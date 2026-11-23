@@ -5,7 +5,7 @@ export const education: EducationEntry[] = [
     school: "Makerere University",
     degree: "Bachelor of Science in Software Engineering",
     period: "2022 – Expected 2027",
-    cgpa: "4.39",
+    cgpa: "4.38",
     borderColor: "border-l-primary",
     highlights: [
       "Specialising in AI/ML and Enterprise Application Development",
