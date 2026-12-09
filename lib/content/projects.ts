@@ -92,7 +92,7 @@ export const projects: Project[] = [
     slug: "food-ordering-app",
     title: "FoodOrderingApp",
     summary:
-      "Food ordering with MTN MoMo and Airtel Money checkout: idempotency keys mean a retried payment never charges twice, the server prices every order, and live order tracking runs over a WebSocket that resends the current state on reconnect. The menu works offline.",
+      "Food ordering with a demo MTN MoMo and Airtel Money checkout (the bundled server simulates the payment provider): idempotency keys mean a retried payment never charges twice, the server prices every order, and live order tracking runs over a WebSocket that resends the current state on reconnect. The menu works offline.",
     image: "/images/food-ordering-cover.png",
     category: "mobile",
     stack: ["Kotlin", "Jetpack Compose", "Navigation", "Clean Architecture", "Room", "Ktor"],
