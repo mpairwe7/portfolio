@@ -73,6 +73,54 @@ export const projects: Project[] = [
 
   // ── Shipped work ──────────────────────────────────────────────────────────
   {
+    slug: "taskapp",
+    title: "TaskApp",
+    summary:
+      "Offline-first Android task app for patchy networks: edits save to Room first and sync through WorkManager with backoff, version-checked pushes settle conflicts, and live updates arrive over a WebSocket only while the screen is open. Shared Kotlin Multiplatform core tested on Android and iOS.",
+    image: "/images/taskapp-cover.png",
+    category: "mobile",
+    stack: ["Kotlin", "Jetpack Compose", "Room", "WorkManager", "Kotlin Multiplatform", "Ktor"],
+    metrics: [
+      { label: "Unit tests", value: "39" },
+      { label: "Release APK", value: "1.6 MB" },
+    ],
+    repoUrl: "https://github.com/mpairwe7/TaskApp",
+    status: "shipped",
+    featured: false,
+  },
+  {
+    slug: "food-ordering-app",
+    title: "FoodOrderingApp",
+    summary:
+      "Food ordering with MTN MoMo and Airtel Money checkout: idempotency keys mean a retried payment never charges twice, the server prices every order, and live order tracking runs over a WebSocket that resends the current state on reconnect. The menu works offline.",
+    image: "/images/food-ordering-cover.png",
+    category: "mobile",
+    stack: ["Kotlin", "Jetpack Compose", "Navigation", "Clean Architecture", "Room", "Ktor"],
+    metrics: [
+      { label: "Unit tests", value: "29" },
+      { label: "Release APK", value: "1.6 MB" },
+    ],
+    repoUrl: "https://github.com/mpairwe7/FoodOrderingApp",
+    status: "shipped",
+    featured: false,
+  },
+  {
+    slug: "car-rental-app",
+    title: "CarRentalApp",
+    summary:
+      "Car rental with live availability and no double bookings: the server checks and books under one lock. An MVI booking form with a pure, unit-tested reducer, and on-device ML Kit text recognition that reads the driving permit from a photo.",
+    image: "/images/car-rental-cover.png",
+    category: "mobile",
+    stack: ["Kotlin", "Jetpack Compose", "MVI", "ML Kit", "Kotlin Multiplatform", "Ktor"],
+    metrics: [
+      { label: "Unit tests", value: "29" },
+      { label: "Release APK", value: "2.5 MB" },
+    ],
+    repoUrl: "https://github.com/mpairwe7/CarRentalApp",
+    status: "shipped",
+    featured: false,
+  },
+  {
     slug: "aws-serverless-ecommerce",
     title: "AWS Serverless E-commerce Platform",
     summary:
@@ -172,17 +220,6 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    slug: "taskapp",
-    title: "TaskApp",
-    summary:
-      "Kotlin Android app for productivity tracking with real-time Firebase sync and smart reminders.",
-    image: "/images/task.jpg",
-    category: "mobile",
-    stack: ["Kotlin", "Android", "Firebase"],
-    status: "shipped",
-    featured: false,
-  },
-  {
     slug: "smartdiscussionforum",
     title: "Smart Discussion Forum",
     summary:
@@ -224,7 +261,7 @@ export const projects: Project[] = [
     category: "web",
     stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind", "motion", "MDX"],
     liveUrl: "https://www.mpairwelauben.me",
-    repoUrl: "https://github.com/mpairweLandwind",
+    repoUrl: "https://github.com/mpairwe7/portfolio",
     status: "shipped",
     featured: false,
   },
