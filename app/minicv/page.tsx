@@ -13,9 +13,10 @@ import {
   Mail,
   MapPin,
   Phone,
-  Puzzle,
+  Smartphone,
 } from "lucide-react"
 import { profile } from "@/lib/content/profile"
+import { kotlinApps } from "@/lib/content/projects"
 import { experiences } from "@/lib/content/experience"
 import { education } from "@/lib/content/education"
 import { ionatec } from "@/lib/content/ionatec"
@@ -37,13 +38,13 @@ const lastName = rest.join(" ")
 // Curated, hackathon-tailored subset of the full experience list. Order maps
 // to the organizers' stated priorities: security engineering → automated
 // workflows → demonstrable digital MVP → rapid mobile prototyping. Bullets are
-// trimmed to the two most relevant per role to keep the CV to a single page.
+// trimmed to the most relevant one or two per role to keep the CV to a single page.
 const FEATURED: { company: string; bulletIndexes: number[]; tagCount: number }[] =
   [
     { company: "AIBOS Uganda", bulletIndexes: [0, 2], tagCount: 6 },
-    { company: "IONATECH", bulletIndexes: [0, 2], tagCount: 6 },
+    { company: "IONATECH", bulletIndexes: [0], tagCount: 6 },
     { company: "Sauti Health", bulletIndexes: [2, 3], tagCount: 6 },
-    { company: "Makerere University", bulletIndexes: [0, 3], tagCount: 5 },
+    { company: "Makerere University", bulletIndexes: [0], tagCount: 5 },
   ]
 
 const featuredExperience = FEATURED.map((f) => {
@@ -57,8 +58,8 @@ const featuredExperience = FEATURED.map((f) => {
   }
 })
 
-// SE, prior CE degree, and the ICT diploma — compact, no highlight bullets.
-const eduEntries = education.slice(0, 3)
+// Every entry, compact, no highlight bullets.
+const eduEntries = education
 
 // Hackathon-relevant skill groupings — leads with security + automation, the
 // two backgrounds the poster explicitly calls out, then rapid-build tooling.
@@ -185,6 +186,28 @@ export default function MiniCvPage() {
             ))}
           </section>
 
+          {/* Kotlin & Android projects */}
+          <section className={styles.section}>
+            <div className={styles.band}>
+              <Smartphone className={styles.bandIcon} aria-hidden="true" />
+              <span className={styles.bandTitle}>KOTLIN &amp; ANDROID PROJECTS</span>
+            </div>
+            {kotlinApps.map((p) => (
+              <article key={p.slug} className={styles.entry}>
+                <p className={styles.entryTitle}>
+                  {p.title}
+                  {p.repoUrl && (
+                    <span className={styles.entryPeriod}>
+                      {" · "}
+                      <a href={p.repoUrl}>{p.repoUrl.replace(/^https?:\/\//, "")}</a>
+                    </span>
+                  )}
+                </p>
+                <p className={styles.entrySub}>{p.tagline}</p>
+              </article>
+            ))}
+          </section>
+
           {/* Education */}
           <section className={styles.section}>
             <div className={styles.band}>
@@ -194,9 +217,8 @@ export default function MiniCvPage() {
             {eduEntries.map((edu) => (
               <article key={edu.degree} className={styles.entry}>
                 <p className={styles.entryTitle}>{edu.degree}</p>
-                <p className={styles.entrySub}>{edu.school}</p>
-                <p className={styles.entryPeriod}>
-                  {edu.period}
+                <p className={styles.entrySub}>
+                  {edu.school} · {edu.period}
                   {edu.cgpa ? ` · CGPA ${edu.cgpa}` : ""}
                 </p>
               </article>
@@ -217,21 +239,6 @@ export default function MiniCvPage() {
             ))}
           </section>
 
-          {/* Availability */}
-          <section className={styles.section}>
-            <div className={styles.band}>
-              <Puzzle className={styles.bandIcon} aria-hidden="true" />
-              <span className={styles.bandTitle}>AVAILABILITY</span>
-            </div>
-            <p className={styles.availTitle}>Participation Eligibility</p>
-            <p className={styles.availMeta}>
-              10–13 July 2026 · in person · Kampala
-            </p>
-            <p className={styles.availText}>
-              Eligible as a current student at Makerere University, and ready to
-              anchor an assigned team of 3–6 with a demonstrable digital build.
-            </p>
-          </section>
         </main>
       </article>
     </div>

@@ -10,6 +10,7 @@ import { certifications } from "@/lib/content/certifications"
 import { references } from "@/lib/content/references"
 import { ionatec } from "@/lib/content/ionatec"
 import { sauti } from "@/lib/content/sauti"
+import { kotlinApps } from "@/lib/content/projects"
 
 export const metadata: Metadata = {
   title: "Resume",
@@ -220,6 +221,35 @@ export default function ResumePage() {
                       ))}
                     </ul>
                     <p className="resume-exp-tags">{exp.tags.join(" · ")}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </MainSection>
+
+          <MainSection title="Kotlin & Android Projects">
+            <div className="resume-exp-list">
+              {kotlinApps.map((p) => (
+                <article key={p.slug} className="resume-exp">
+                  <div className="resume-exp-left">
+                    <p className="resume-exp-company">{p.title}</p>
+                    <p className="resume-exp-loc">Open source</p>
+                    {p.metrics?.map((m) => (
+                      <p key={m.label} className="resume-exp-period">
+                        {m.label}: {m.value.replace(/ /g, " ")}
+                      </p>
+                    ))}
+                  </div>
+                  <div className="resume-exp-right">
+                    <ul className="resume-exp-bullets">
+                      <li>{p.summary}</li>
+                    </ul>
+                    <p className="resume-exp-tags">{p.stack.join(" · ").toUpperCase()}</p>
+                    {p.repoUrl && (
+                      <p className="resume-exp-tags">
+                        <a href={p.repoUrl}>{p.repoUrl.replace(/^https?:\/\//, "")}</a>
+                      </p>
+                    )}
                   </div>
                 </article>
               ))}

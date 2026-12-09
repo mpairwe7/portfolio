@@ -178,7 +178,7 @@
 }
 
 .section + .section .band {
-  margin-top: 9px;
+  margin-top: 7px;
 }
 
 .bandIcon {
@@ -194,7 +194,7 @@
 
 /* Entries (experience + education) */
 .entry {
-  margin-bottom: 6px;
+  margin-bottom: 5px;
 }
 
 .entryTitle {
@@ -236,7 +236,7 @@
 
 /* Skills */
 .skillGroup {
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .skillLabel {
@@ -251,27 +251,6 @@
   color: var(--ink-soft);
   margin: 1px 0 0;
   line-height: 1.3;
-}
-
-/* Availability */
-.availTitle {
-  font-size: 11.5px;
-  font-weight: 700;
-  color: #1a1a1a;
-  margin: 0;
-}
-
-.availMeta {
-  font-size: 10px;
-  color: var(--muted);
-  margin: 1px 0 0;
-}
-
-.availText {
-  font-size: 10.8px;
-  color: var(--ink-soft);
-  line-height: 1.34;
-  margin: 3px 0 0;
 }
 
 /* ── Print / PDF ──────────────────────────────────────────────────────── */

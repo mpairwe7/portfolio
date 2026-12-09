@@ -75,6 +75,7 @@ export const projects: Project[] = [
   {
     slug: "taskapp",
     title: "TaskApp",
+    tagline: "Offline-first task sync with Room and WorkManager, conflict resolution and a Kotlin Multiplatform core",
     summary:
       "Offline-first Android task app for patchy networks: edits save to Room first and sync through WorkManager with backoff, version-checked pushes settle conflicts, and live updates arrive over a WebSocket only while the screen is open. Shared Kotlin Multiplatform core tested on Android and iOS.",
     image: "/images/taskapp-cover.png",
@@ -91,6 +92,7 @@ export const projects: Project[] = [
   {
     slug: "food-ordering-app",
     title: "FoodOrderingApp",
+    tagline: "Demo mobile-money checkout that can't charge twice, with live order tracking over WebSockets",
     summary:
       "Food ordering with a demo MTN MoMo and Airtel Money checkout (the bundled server simulates the payment provider): idempotency keys mean a retried payment never charges twice, the server prices every order, and live order tracking runs over a WebSocket that resends the current state on reconnect. The menu works offline.",
     image: "/images/food-ordering-cover.png",
@@ -107,6 +109,7 @@ export const projects: Project[] = [
   {
     slug: "car-rental-app",
     title: "CarRentalApp",
+    tagline: "Live availability without double bookings, an MVI booking form and on-device ML Kit permit scanning",
     summary:
       "Car rental with live availability and no double bookings: the server checks and books under one lock. An MVI booking form with a pure, unit-tested reducer, and on-device ML Kit text recognition that reads the driving permit from a photo.",
     image: "/images/car-rental-cover.png",
@@ -266,6 +269,11 @@ export const projects: Project[] = [
     featured: false,
   },
 ]
+
+/** The three open-source Kotlin apps, shown on the resume and mini CV. */
+export const kotlinApps: Project[] = ["taskapp", "food-ordering-app", "car-rental-app"].map(
+  (slug) => projects.find((p) => p.slug === slug)!
+)
 
 export const projectTabs: ProjectTab[] = [
   { value: "all", label: "All" },

@@ -16,6 +16,8 @@ export type Project = {
   slug: string
   title: string
   summary: string
+  /** One-line version of the summary, for compact layouts such as the mini CV. */
+  tagline?: string
   image: string
   category: ProjectCategory
   stack: string[]
