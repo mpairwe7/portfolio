@@ -83,7 +83,6 @@ export const experiences: Experience[] = [
     borderColor: "border-l-green-500",
     bullets: [
       "Engineered Smart Discussion Forum — a collaborative academic platform built with Laravel 13, Livewire 3.6, Alpine.js, and Tailwind CSS",
-      "Built TaskApp — a Kotlin task management app with real-time Firebase sync",
       "Developed scalable cross-platform apps using React Native and Flutter",
       "Implemented secure JWT and biometric authentication flows",
       "Delivered a fintech mobile app with digital payments, rewards, and transaction tracking",

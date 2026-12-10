@@ -45,10 +45,10 @@ export const education: EducationEntry[] = [
   },
   {
     school: "Boston High School – Mpala",
-    degree: "Uganda Certificate of Education (UCE)",
-    period: "2011 – 2015",
+    degree: "Uganda Certificate of Education (UCE) & Uganda Advanced Certificate of Education (UACE)",
+    period: "2010 – 2015",
     cgpa: "",
     borderColor: "border-l-orange-500",
-    highlights: ["Graduated in Top 5% of class", "Varsity Debate Team Captain"],
+    highlights: ["Top 5% of class at UCE", "Varsity Debate Team Captain"],
   },
 ]
